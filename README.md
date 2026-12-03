@@ -28,7 +28,7 @@ Questo progetto fornisce:
 
 ### macOS (Apple Silicon & Intel)
 ```bash
-git clone https://github.com/<YOUR-USERNAME>/xerox-phaser-3100mfp-drivers.git
+git clone https://github.com/francescocalo/xerox-phaser-3100mfp-drivers.git
 cd xerox-phaser-3100mfp-drivers
 ./macos/install.sh
 ```
@@ -36,7 +36,7 @@ Consulta [docs/MACOS_GUIDE.md](docs/MACOS_GUIDE.md) per la configurazione dettag
 
 ### Linux (Desktop, Server & Raspberry Pi)
 ```bash
-git clone https://github.com/<YOUR-USERNAME>/xerox-phaser-3100mfp-drivers.git
+git clone https://github.com/francescocalo/xerox-phaser-3100mfp-drivers.git
 cd xerox-phaser-3100mfp-drivers
 ./linux/install.sh
 ```
