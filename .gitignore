@@ -1,0 +1,10 @@
+.DS_Store
+._*
+*.o
+*.saggdi
+*.ras
+/build/
+/linux/filter/
+# Do not commit proprietary third-party Windows driver binaries
+/windows/driver/*
+!/windows/driver/README.txt
